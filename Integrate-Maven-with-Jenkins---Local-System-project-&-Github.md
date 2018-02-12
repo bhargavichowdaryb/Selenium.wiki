@@ -1,7 +1,10 @@
 Steps to integrate maven local system project with jenkins :
 1.Run Local Maven Project in jenkins
+
 Provide pom path in root pom & apply changes
+
 2.Run Github Maven Project 
+
 Add github repo url in source code management -> git section
 
 3.Re-run failures automatically
