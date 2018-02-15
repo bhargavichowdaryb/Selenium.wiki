@@ -24,3 +24,5 @@ http://blogs.microsoft.co.il/meravk/2015/06/10/how-to-schedule-a-build-in-jenkin
 7 Rerun Build if in case of failures
 -> Install "Naginator" plugin & then select "Retry Build after failure" -> in post build actions
 -> Provide no.of max build retry count
+https://www.360logica.com/blog/how-to-retry-a-failed-build-in-jenkins/
+
