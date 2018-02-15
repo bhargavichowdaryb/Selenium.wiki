@@ -19,3 +19,8 @@ https://www.youtube.com/watch?v=f0U_u2f_hQk
 
 6.Run Builds Periodically 
 http://blogs.microsoft.co.il/meravk/2015/06/10/how-to-schedule-a-build-in-jenkins/
+
+
+7 Rerun Build if in case of failures
+-> Install "Naginator" plugin & then select "Retry Build after failure" -> in post build actions
+-> Provide no.of max build retry count
